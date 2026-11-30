@@ -52,18 +52,28 @@ button:hover {
   position: absolute;
   right: 0;
   display: block;
+  z-index: 10;
 }
 
 .senepe {
   position: absolute;
-  left: 45%;
   display: block;
-  scale: 90%;
+  scale: 80%;
   top: 1.05%;
+  z-index: 10;
+  margin: 0 50%;
 }
 
 .coveraYaNnete {
   display: flex;
   flex-wrap: wrap;
   height: 5rem;
+}
+
+#heading {
+  display: flex;
+  width: 50px;
+  overflow-wrap: break-word;
+  margin: 2% 50%;
+  text-align: center;
 }
