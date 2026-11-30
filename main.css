@@ -65,4 +65,5 @@ button:hover {
 .coveraYaNnete {
   display: flex;
   flex-wrap: wrap;
+  height: 5rem;
 }
