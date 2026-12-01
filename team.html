@@ -8,7 +8,7 @@
     <link rel="stylesheet" href="about.css" />
   </head>
   <body>
-    <main>
+    <main class="teamPage">
       <div class="bgbg"><img class="bg" src="media/bg.png" alt="" /></div>
       <div class="coveraYaNnete">
         <div>
@@ -23,12 +23,20 @@
               <p>about</p>
             </li>
             <li>
-              <a href="animation.html"><button type="button">&nbsp;</button></a>
-              <p>logo</p>
-            </li>
-            <li>
               <a href="team.html"><button type="button">&nbsp;</button></a>
               <p>team</p>
+            </li>
+            <li>
+              <a href="branding.html"><button type="button">&nbsp;</button></a>
+              <p>branding</p>
+            </li>
+            <li>
+              <a href="strategy.html"><button type="button">&nbsp;</button></a>
+              <p>strategy</p>
+            </li>
+            <li>
+              <a href="contact.html"><button type="button">&nbsp;</button></a>
+              <p>contact</p>
             </li>
           </ul>
         </div>
@@ -36,43 +44,155 @@
       <div id="heading"><h2>Our Team</h2></div>
       <div id="coveraYaDikarata">
         <div id="dikarata">
-          <div class="karata">
+          <button
+            class="karata"
+            type="button"
+            aria-controls="ramudzuliDetails"
+            onclick="document.getElementById('ramudzuliDetails').showModal()"
+          >
             <img src="media/e1b2f4260a954a531d19caf66791ee94.jpg" alt="pics" />
             <h3>Ramudzuli Mmbi</h3>
             <p>Chief Executive Officer</p>
-          </div>
-          <div class="karata">
+          </button>
+          <button
+            class="karata"
+            type="button"
+            aria-controls="sakumziDetails"
+            onclick="document.getElementById('sakumziDetails').showModal()"
+          >
             <img src="media/e1b2f4260a954a531d19caf66791ee94.jpg" alt="pics" />
             <h3>Sakumzi Sipamla</h3>
             <p>Account Manager & Web Developer</p>
-          </div>
-          <div class="karata">
+          </button>
+          <button
+            class="karata"
+            type="button"
+            aria-controls="leratoDetails"
+            onclick="document.getElementById('leratoDetails').showModal()"
+          >
             <img src="media/e1b2f4260a954a531d19caf66791ee94.jpg" alt="pics" />
             <h3>Lerato Diane</h3>
             <p>Lead Developer</p>
-          </div>
-          <div class="karata">
+          </button>
+          <button
+            class="karata"
+            type="button"
+            aria-controls="linganiDetails"
+            onclick="document.getElementById('linganiDetails').showModal()"
+          >
             <img src="media/e1b2f4260a954a531d19caf66791ee94.jpg" alt="pics" />
             <h3>Lingani Mamugudubi</h3>
             <p>Lead Designer</p>
-          </div>
-          <div class="karata">
+          </button>
+          <button
+            class="karata"
+            type="button"
+            aria-controls="colisileDetails"
+            onclick="document.getElementById('colisileDetails').showModal()"
+          >
             <img src="media/e1b2f4260a954a531d19caf66791ee94.jpg" alt="pics" />
             <h3>Colisile Selepe</h3>
             <p>Art Director & Graphic Designer</p>
-          </div>
-          <div class="karata">
+          </button>
+          <button
+            class="karata"
+            type="button"
+            aria-controls="owamiDetails"
+            onclick="document.getElementById('owamiDetails').showModal()"
+          >
             <img src="media/e1b2f4260a954a531d19caf66791ee94.jpg" alt="pics" />
             <h3>Owami Jijane</h3>
             <p>Creative Director</p>
-          </div>
-          <div class="karata">
+          </button>
+          <button
+            class="karata"
+            type="button"
+            aria-controls="ronnyDetails"
+            onclick="document.getElementById('ronnyDetails').showModal()"
+          >
             <img src="media/e1b2f4260a954a531d19caf66791ee94.jpg" alt="pics" />
             <h3>Ronny Baloyi</h3>
             <p>Marketing Manager</p>
-          </div>
+          </button>
         </div>
       </div>
+      <dialog id="ramudzuliDetails">
+        <form method="dialog">
+          <button class="dialogClose" type="submit">Close</button>
+        </form>
+        <img
+          src="media/e1b2f4260a954a531d19caf66791ee94.jpg"
+          alt="Ramudzuli Mmbi"
+        />
+        <h2>Ramudzuli Mmbi</h2>
+        <p>Add information about Ramudzuli Mmbi here.</p>
+      </dialog>
+      <dialog id="sakumziDetails">
+        <form method="dialog">
+          <button class="dialogClose" type="submit">Close</button>
+        </form>
+        <img
+          src="media/e1b2f4260a954a531d19caf66791ee94.jpg"
+          alt="Sakumzi Sipamla"
+        />
+        <h2>Sakumzi Sipamla</h2>
+        <p>Add information about Sakumzi Sipamla here.</p>
+      </dialog>
+      <dialog id="leratoDetails">
+        <form method="dialog">
+          <button class="dialogClose" type="submit">Close</button>
+        </form>
+        <img
+          src="media/e1b2f4260a954a531d19caf66791ee94.jpg"
+          alt="Lerato Diane"
+        />
+        <h2>Lerato Diane</h2>
+        <p>Add information about Lerato Diane here.</p>
+      </dialog>
+      <dialog id="linganiDetails">
+        <form method="dialog">
+          <button class="dialogClose" type="submit">Close</button>
+        </form>
+        <img
+          src="media/e1b2f4260a954a531d19caf66791ee94.jpg"
+          alt="Lingani Mamugudubi"
+        />
+        <h2>Lingani Mamugudubi</h2>
+        <p>Add information about Lingani Mamugudubi here.</p>
+      </dialog>
+      <dialog id="colisileDetails">
+        <form method="dialog">
+          <button class="dialogClose" type="submit">Close</button>
+        </form>
+        <img
+          src="media/e1b2f4260a954a531d19caf66791ee94.jpg"
+          alt="Colisile Selepe"
+        />
+        <h2>Colisile Selepe</h2>
+        <p>Add information about Colisile Selepe here.</p>
+      </dialog>
+      <dialog id="owamiDetails">
+        <form method="dialog">
+          <button class="dialogClose" type="submit">Close</button>
+        </form>
+        <img
+          src="media/e1b2f4260a954a531d19caf66791ee94.jpg"
+          alt="Owami Jijane"
+        />
+        <h2>Owami Jijane</h2>
+        <p>Add information about Owami Jijane here.</p>
+      </dialog>
+      <dialog id="ronnyDetails">
+        <form method="dialog">
+          <button class="dialogClose" type="submit">Close</button>
+        </form>
+        <img
+          src="media/e1b2f4260a954a531d19caf66791ee94.jpg"
+          alt="Ronny Baloyi"
+        />
+        <h2>Ronny Baloyi</h2>
+        <p>Add information about Ronny Baloyi here.</p>
+      </dialog>
     </main>
   </body>
 </html>
