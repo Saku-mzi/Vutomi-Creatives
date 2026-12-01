@@ -43,25 +43,115 @@
       </div>
 
       <div id="heading"><h2>Branding</h2></div>
-      <div class="brandingYellow"></div>
-      <section class="brandingShowcase" aria-label="Branding project placeholders">
-        <div class="brandingPanel brandingPanelLeft">
-          <img src="media/square-duotone.svg" alt="" />
+      <section class="brandingCarousel" aria-label="Branding project carousel">
+        <div class="brandingYellow"></div>
+        <div class="brandingSlides" aria-live="polite">
+          <div class="brandingPanel brandingPreviousPanel" aria-hidden="true">
+            <img src="media/square-duotone.svg" alt="Uniform branding placeholder" />
+          </div>
+          <div class="brandingPanel" aria-hidden="true">
+            <img src="media/square-duotone.svg" alt="Vehicle branding placeholder" />
+          </div>
+          <div class="brandingPanel brandingCurrentPanel" aria-hidden="false">
+            <img src="media/square-duotone.svg" alt="Corporate identity placeholder" />
+          </div>
+          <div class="brandingPanel brandingNextPanel" aria-hidden="true">
+            <img src="media/square-duotone.svg" alt="Corporate gifting placeholder" />
+          </div>
+          <div class="brandingPanel" aria-hidden="true">
+            <img src="media/square-duotone.svg" alt="Stationery placeholder" />
+          </div>
         </div>
-        <div class="brandingPanel brandingPanelCenter">
-          <img src="media/logo.png" alt="" />
-        </div>
-        <div class="brandingPanel brandingPanelRight">
-          <img src="media/square-duotone.svg" alt="" />
-        </div>
+        <button
+          class="brandingArrow brandingArrowPrevious"
+          type="button"
+          aria-label="Previous branding category"
+        >
+          &lsaquo;
+        </button>
+        <button
+          class="brandingArrow brandingArrowNext"
+          type="button"
+          aria-label="Next branding category"
+        >
+          &rsaquo;
+        </button>
       </section>
-      <div class="brandingCategories">
-        <div>UNIFORM</div>
-        <div>VEHICLE<br />BRANDING</div>
-        <div class="selectedCategory">CORPORATE<br />IDENTITY</div>
-        <div>CORPORATE<br />GIFTING</div>
-        <div>STATIONERY</div>
+      <div class="brandingCategories" role="group" aria-label="Choose a branding category">
+        <button class="brandingCategory" type="button" aria-pressed="false">
+          UNIFORM
+        </button>
+        <button class="brandingCategory" type="button" aria-pressed="false">
+          VEHICLE<br />BRANDING
+        </button>
+        <button class="brandingCategory selectedCategory" type="button" aria-pressed="true">
+          CORPORATE<br />IDENTITY
+        </button>
+        <button class="brandingCategory" type="button" aria-pressed="false">
+          CORPORATE<br />GIFTING
+        </button>
+        <button class="brandingCategory" type="button" aria-pressed="false">
+          STATIONERY
+        </button>
       </div>
+      <script>
+        const brandingPanels = document.querySelectorAll(".brandingPanel");
+        const brandingCategories = document.querySelectorAll(".brandingCategory");
+        const previousBrandingButton = document.querySelector(
+          ".brandingArrowPrevious"
+        );
+        const nextBrandingButton = document.querySelector(".brandingArrowNext");
+        let currentBrandingIndex = 2;
+
+        function showBrandingCategory(index) {
+          currentBrandingIndex =
+            (index + brandingPanels.length) % brandingPanels.length;
+
+          const previousIndex =
+            (currentBrandingIndex + brandingPanels.length - 1) %
+            brandingPanels.length;
+          const nextIndex =
+            (currentBrandingIndex + 1) % brandingPanels.length;
+
+          brandingPanels.forEach((panel, panelIndex) => {
+            panel.classList.remove(
+              "brandingPreviousPanel",
+              "brandingCurrentPanel",
+              "brandingNextPanel"
+            );
+            panel.setAttribute("aria-hidden", "true");
+
+            if (panelIndex === previousIndex) {
+              panel.classList.add("brandingPreviousPanel");
+            } else if (panelIndex === currentBrandingIndex) {
+              panel.classList.add("brandingCurrentPanel");
+              panel.setAttribute("aria-hidden", "false");
+            } else if (panelIndex === nextIndex) {
+              panel.classList.add("brandingNextPanel");
+            }
+          });
+
+          brandingCategories.forEach((category, categoryIndex) => {
+            const isSelected = categoryIndex === currentBrandingIndex;
+            category.classList.toggle("selectedCategory", isSelected);
+            category.setAttribute("aria-pressed", isSelected);
+          });
+        }
+
+        previousBrandingButton.addEventListener("click", () => {
+          showBrandingCategory(currentBrandingIndex - 1);
+        });
+
+        nextBrandingButton.addEventListener("click", () => {
+          showBrandingCategory(currentBrandingIndex + 1);
+        });
+
+        brandingCategories.forEach((category, categoryIndex) => {
+          category.addEventListener("click", () => {
+            showBrandingCategory(categoryIndex);
+          });
+        });
+      </script>
     </main>
   </body>
 </html>
