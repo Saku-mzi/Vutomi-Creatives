@@ -43,112 +43,347 @@
       </div>
 
       <div id="heading"><h2>Branding</h2></div>
-      <section class="brandingCarousel" aria-label="Branding project carousel">
-        <div class="brandingYellow"></div>
-        <div class="brandingSlides" aria-live="polite">
-          <div class="brandingPanel brandingPreviousPanel" aria-hidden="true">
-            <img src="media/square-duotone.svg" alt="Uniform branding placeholder" />
-          </div>
-          <div class="brandingPanel" aria-hidden="true">
-            <img src="media/square-duotone.svg" alt="Vehicle branding placeholder" />
-          </div>
-          <div class="brandingPanel brandingCurrentPanel" aria-hidden="false">
-            <img src="media/square-duotone.svg" alt="Corporate identity placeholder" />
-          </div>
-          <div class="brandingPanel brandingNextPanel" aria-hidden="true">
-            <img src="media/square-duotone.svg" alt="Corporate gifting placeholder" />
-          </div>
-          <div class="brandingPanel" aria-hidden="true">
-            <img src="media/square-duotone.svg" alt="Stationery placeholder" />
-          </div>
-        </div>
-        <button
-          class="brandingArrow brandingArrowPrevious"
-          type="button"
-          aria-label="Previous branding category"
+      <div class="brandingCategorySections">
+        <section
+          id="uniformSection"
+          class="brandingCategorySection"
+          aria-labelledby="uniformCategory"
+          data-current-index="0"
+          hidden
         >
-          &lsaquo;
-        </button>
-        <button
-          class="brandingArrow brandingArrowNext"
-          type="button"
-          aria-label="Next branding category"
+          <div class="brandingSlides" aria-live="polite">
+            <figure class="brandingPanel" aria-hidden="true">
+              <img src="media/square-duotone.svg" alt="" />
+              <figcaption>Branded T-shirt</figcaption>
+            </figure>
+            <figure class="brandingPanel" aria-hidden="true">
+              <img src="media/square-duotone.svg" alt="" />
+              <figcaption>Branded polo</figcaption>
+            </figure>
+            <figure class="brandingPanel" aria-hidden="true">
+              <img src="media/square-duotone.svg" alt="" />
+              <figcaption>Branded jacket</figcaption>
+            </figure>
+            <figure class="brandingPanel" aria-hidden="true">
+              <img src="media/square-duotone.svg" alt="" />
+              <figcaption>Branded cap</figcaption>
+            </figure>
+          </div>
+          <button
+            class="brandingArrow brandingArrowPrevious"
+            type="button"
+            data-direction="previous"
+            aria-label="Previous uniform image"
+          >
+            &lsaquo;
+          </button>
+          <button
+            class="brandingArrow brandingArrowNext"
+            type="button"
+            data-direction="next"
+            aria-label="Next uniform image"
+          >
+            &rsaquo;
+          </button>
+        </section>
+        <section
+          id="vehicleBrandingSection"
+          class="brandingCategorySection"
+          aria-labelledby="vehicleBrandingCategory"
+          data-current-index="0"
+          hidden
         >
-          &rsaquo;
-        </button>
-      </section>
+          <div class="brandingSlides" aria-live="polite">
+            <figure class="brandingPanel" aria-hidden="true">
+              <img src="media/square-duotone.svg" alt="" />
+              <figcaption>Car wrap</figcaption>
+            </figure>
+            <figure class="brandingPanel" aria-hidden="true">
+              <img src="media/square-duotone.svg" alt="" />
+              <figcaption>Delivery van</figcaption>
+            </figure>
+            <figure class="brandingPanel" aria-hidden="true">
+              <img src="media/square-duotone.svg" alt="" />
+              <figcaption>Fleet branding</figcaption>
+            </figure>
+            <figure class="brandingPanel" aria-hidden="true">
+              <img src="media/square-duotone.svg" alt="" />
+              <figcaption>Vehicle decals</figcaption>
+            </figure>
+          </div>
+          <button
+            class="brandingArrow brandingArrowPrevious"
+            type="button"
+            data-direction="previous"
+            aria-label="Previous vehicle branding image"
+          >
+            &lsaquo;
+          </button>
+          <button
+            class="brandingArrow brandingArrowNext"
+            type="button"
+            data-direction="next"
+            aria-label="Next vehicle branding image"
+          >
+            &rsaquo;
+          </button>
+        </section>
+        <section
+          id="corporateIdentitySection"
+          class="brandingCategorySection"
+          aria-labelledby="corporateIdentityCategory"
+          data-current-index="0"
+        >
+          <div class="brandingSlides" aria-live="polite">
+            <figure class="brandingPanel" aria-hidden="true">
+              <img src="media/square-duotone.svg" alt="" />
+              <figcaption>Business cards</figcaption>
+            </figure>
+            <figure class="brandingPanel" aria-hidden="true">
+              <img src="media/square-duotone.svg" alt="" />
+              <figcaption>Letterhead</figcaption>
+            </figure>
+            <figure class="brandingPanel" aria-hidden="true">
+              <img src="media/square-duotone.svg" alt="" />
+              <figcaption>Envelopes</figcaption>
+            </figure>
+            <figure class="brandingPanel" aria-hidden="true">
+              <img src="media/square-duotone.svg" alt="" />
+              <figcaption>Brand guidelines</figcaption>
+            </figure>
+            <figure class="brandingPanel" aria-hidden="true">
+              <img src="media/square-duotone.svg" alt="" />
+              <figcaption>Logo applications</figcaption>
+            </figure>
+          </div>
+          <button
+            class="brandingArrow brandingArrowPrevious"
+            type="button"
+            data-direction="previous"
+            aria-label="Previous corporate identity image"
+          >
+            &lsaquo;
+          </button>
+          <button
+            class="brandingArrow brandingArrowNext"
+            type="button"
+            data-direction="next"
+            aria-label="Next corporate identity image"
+          >
+            &rsaquo;
+          </button>
+        </section>
+        <section
+          id="corporateGiftingSection"
+          class="brandingCategorySection"
+          aria-labelledby="corporateGiftingCategory"
+          data-current-index="0"
+          hidden
+        >
+          <div class="brandingSlides" aria-live="polite">
+            <figure class="brandingPanel" aria-hidden="true">
+              <img src="media/square-duotone.svg" alt="" />
+              <figcaption>Branded mug</figcaption>
+            </figure>
+            <figure class="brandingPanel" aria-hidden="true">
+              <img src="media/square-duotone.svg" alt="" />
+              <figcaption>Gift box</figcaption>
+            </figure>
+            <figure class="brandingPanel" aria-hidden="true">
+              <img src="media/square-duotone.svg" alt="" />
+              <figcaption>Gift bag</figcaption>
+            </figure>
+            <figure class="brandingPanel" aria-hidden="true">
+              <img src="media/square-duotone.svg" alt="" />
+              <figcaption>Branded backpack</figcaption>
+            </figure>
+          </div>
+          <button
+            class="brandingArrow brandingArrowPrevious"
+            type="button"
+            data-direction="previous"
+            aria-label="Previous corporate gifting image"
+          >
+            &lsaquo;
+          </button>
+          <button
+            class="brandingArrow brandingArrowNext"
+            type="button"
+            data-direction="next"
+            aria-label="Next corporate gifting image"
+          >
+            &rsaquo;
+          </button>
+        </section>
+        <section
+          id="stationerySection"
+          class="brandingCategorySection"
+          aria-labelledby="stationeryCategory"
+          data-current-index="0"
+          hidden
+        >
+          <div class="brandingSlides" aria-live="polite">
+            <figure class="brandingPanel" aria-hidden="true">
+              <img src="media/square-duotone.svg" alt="" />
+              <figcaption>Notepad</figcaption>
+            </figure>
+            <figure class="brandingPanel" aria-hidden="true">
+              <img src="media/square-duotone.svg" alt="" />
+              <figcaption>Notebook</figcaption>
+            </figure>
+            <figure class="brandingPanel" aria-hidden="true">
+              <img src="media/square-duotone.svg" alt="" />
+              <figcaption>Folder</figcaption>
+            </figure>
+            <figure class="brandingPanel" aria-hidden="true">
+              <img src="media/square-duotone.svg" alt="" />
+              <figcaption>Branded pen</figcaption>
+            </figure>
+          </div>
+          <button
+            class="brandingArrow brandingArrowPrevious"
+            type="button"
+            data-direction="previous"
+            aria-label="Previous stationery image"
+          >
+            &lsaquo;
+          </button>
+          <button
+            class="brandingArrow brandingArrowNext"
+            type="button"
+            data-direction="next"
+            aria-label="Next stationery image"
+          >
+            &rsaquo;
+          </button>
+        </section>
+      </div>
       <div class="brandingCategories" role="group" aria-label="Choose a branding category">
-        <button class="brandingCategory" type="button" aria-pressed="false">
+        <button
+          id="uniformCategory"
+          class="brandingCategory"
+          type="button"
+          aria-controls="uniformSection"
+          aria-pressed="false"
+        >
           UNIFORM
         </button>
-        <button class="brandingCategory" type="button" aria-pressed="false">
+        <button
+          id="vehicleBrandingCategory"
+          class="brandingCategory"
+          type="button"
+          aria-controls="vehicleBrandingSection"
+          aria-pressed="false"
+        >
           VEHICLE<br />BRANDING
         </button>
-        <button class="brandingCategory selectedCategory" type="button" aria-pressed="true">
+        <button
+          id="corporateIdentityCategory"
+          class="brandingCategory selectedCategory"
+          type="button"
+          aria-controls="corporateIdentitySection"
+          aria-pressed="true"
+        >
           CORPORATE<br />IDENTITY
         </button>
-        <button class="brandingCategory" type="button" aria-pressed="false">
+        <button
+          id="corporateGiftingCategory"
+          class="brandingCategory"
+          type="button"
+          aria-controls="corporateGiftingSection"
+          aria-pressed="false"
+        >
           CORPORATE<br />GIFTING
         </button>
-        <button class="brandingCategory" type="button" aria-pressed="false">
+        <button
+          id="stationeryCategory"
+          class="brandingCategory"
+          type="button"
+          aria-controls="stationerySection"
+          aria-pressed="false"
+        >
           STATIONERY
         </button>
       </div>
       <script>
-        const brandingPanels = document.querySelectorAll(".brandingPanel");
         const brandingCategories = document.querySelectorAll(".brandingCategory");
-        const previousBrandingButton = document.querySelector(
-          ".brandingArrowPrevious"
+        const brandingSections = document.querySelectorAll(
+          ".brandingCategorySection"
         );
-        const nextBrandingButton = document.querySelector(".brandingArrowNext");
-        let currentBrandingIndex = 2;
+        const brandingArrows = document.querySelectorAll(".brandingArrow");
 
-        function showBrandingCategory(index) {
-          currentBrandingIndex =
-            (index + brandingPanels.length) % brandingPanels.length;
-
+        function updateProductCarousel(section) {
+          const products = section.querySelectorAll(".brandingPanel");
+          const currentIndex = Number(section.dataset.currentIndex);
           const previousIndex =
-            (currentBrandingIndex + brandingPanels.length - 1) %
-            brandingPanels.length;
-          const nextIndex =
-            (currentBrandingIndex + 1) % brandingPanels.length;
+            (currentIndex + products.length - 1) % products.length;
+          const nextIndex = (currentIndex + 1) % products.length;
 
-          brandingPanels.forEach((panel, panelIndex) => {
-            panel.classList.remove(
+          products.forEach((product, productIndex) => {
+            product.classList.remove(
               "brandingPreviousPanel",
               "brandingCurrentPanel",
               "brandingNextPanel"
             );
-            panel.setAttribute("aria-hidden", "true");
+            product.setAttribute("aria-hidden", "true");
 
-            if (panelIndex === previousIndex) {
-              panel.classList.add("brandingPreviousPanel");
-            } else if (panelIndex === currentBrandingIndex) {
-              panel.classList.add("brandingCurrentPanel");
-              panel.setAttribute("aria-hidden", "false");
-            } else if (panelIndex === nextIndex) {
-              panel.classList.add("brandingNextPanel");
+            if (productIndex === previousIndex) {
+              product.classList.add("brandingPreviousPanel");
+            } else if (productIndex === currentIndex) {
+              product.classList.add("brandingCurrentPanel");
+              product.setAttribute("aria-hidden", "false");
+            } else if (productIndex === nextIndex) {
+              product.classList.add("brandingNextPanel");
             }
-          });
-
-          brandingCategories.forEach((category, categoryIndex) => {
-            const isSelected = categoryIndex === currentBrandingIndex;
-            category.classList.toggle("selectedCategory", isSelected);
-            category.setAttribute("aria-pressed", isSelected);
           });
         }
 
-        previousBrandingButton.addEventListener("click", () => {
-          showBrandingCategory(currentBrandingIndex - 1);
+        function showBrandingSection(category) {
+          const sectionId = category.getAttribute("aria-controls");
+          const selectedSection = document.getElementById(sectionId);
+
+          if (selectedSection === null) {
+            throw new Error("The selected branding section was not found.");
+          }
+
+          brandingCategories.forEach((categoryButton) => {
+            const isSelected = categoryButton === category;
+            categoryButton.classList.toggle("selectedCategory", isSelected);
+            categoryButton.setAttribute("aria-pressed", isSelected);
+          });
+
+          brandingSections.forEach((section) => {
+            section.hidden = section !== selectedSection;
+          });
+        }
+
+        brandingSections.forEach((section) => {
+          updateProductCarousel(section);
         });
 
-        nextBrandingButton.addEventListener("click", () => {
-          showBrandingCategory(currentBrandingIndex + 1);
-        });
-
-        brandingCategories.forEach((category, categoryIndex) => {
+        brandingCategories.forEach((category) => {
           category.addEventListener("click", () => {
-            showBrandingCategory(categoryIndex);
+            showBrandingSection(category);
+          });
+        });
+
+        brandingArrows.forEach((arrow) => {
+          arrow.addEventListener("click", () => {
+            const section = arrow.closest(".brandingCategorySection");
+
+            if (section === null) {
+              throw new Error("The product carousel section was not found.");
+            }
+
+            const products = section.querySelectorAll(".brandingPanel");
+            const direction = arrow.dataset.direction === "next" ? 1 : -1;
+            const currentIndex = Number(section.dataset.currentIndex);
+
+            section.dataset.currentIndex = String(
+              (currentIndex + direction + products.length) % products.length
+            );
+
+            updateProductCarousel(section);
           });
         });
       </script>
