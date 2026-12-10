@@ -248,7 +248,7 @@ button {
 
 button:hover {
   background-color: rgb(255, 221, 0);
-  scale: 1.2;
+  scale: 1.1;
   cursor: pointer;
 }
 
@@ -261,6 +261,7 @@ button:hover {
   right: 0;
   display: block;
   z-index: 10;
+  padding: 5rem;
 }
 
 .senepe {
