@@ -174,8 +174,8 @@ button:hover {
 }
 
 dialog {
-  width: 30vw;
-  height: 50vh;
+  width: 30dvw;
+  height: 50dvh;
   margin: auto;
   padding: 2rem;
   border: 2px solid rgb(255, 238, 0);
@@ -183,6 +183,14 @@ dialog {
   text-align: center;
   overflow: auto;
   border-radius: 0.5%;
+
+  p {
+    width:23vw;
+    align-items: center;
+    position: absolute;
+    left: 6rem;
+    top: 21rem
+  }
 }
 
 dialog img {
