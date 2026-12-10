@@ -2,7 +2,8 @@
   margin: 0;
   padding: 0;
   color: rgb(255, 255, 255);
-  font-family: Helvetica, Arial, sans-serif;
+  font-family: inherit;
+  border: 0;
 }
 
 html,
@@ -99,11 +100,13 @@ button:hover {
 .senepe {
   position: absolute;
   display: block;
-  scale: 80%;
+  width: 2.65rem;
   top: 0;
   bottom: 0;
+  left: 50%;
   z-index: 10;
-  margin: auto 50%;
+  margin: auto 0;
+  transform: translateX(-50%);
 }
 
 .coveraYaNnete {
@@ -116,14 +119,15 @@ button:hover {
 
 #heading {
   position: absolute;
-  top: 16%;
-  left: 8%;
+  top: 15%;
+  left: 50%;
   z-index: 10;
-  text-align: left;
+  transform: translateX(-50%);
+  text-align: center;
 }
 
 #heading h2 {
-  font-size: 1.5rem;
+font-size: 2rem;  line-height: 1.1;
   text-transform: uppercase;
 }
 
@@ -206,16 +210,19 @@ button:hover {
 }
 
 .aboutPhoto {
+  position: relative;
   display: block;
-  width: 100%;
+  width: 95%;
+  top: 10%;
+  left: 10%;
   aspect-ratio: 3 / 2;
   object-fit: cover;
   border-radius: 2rem;
 }
 
 .aboutText {
-  padding-top: 3rem;
-  font-size: 0.875rem;
+  padding-top: 3.5rem;
+  font-size: 1.1rem;
   line-height: 1.2;
 }
 
@@ -229,19 +236,14 @@ button:hover {
 
 .missionVision {
   position: absolute;
-  right: 5%;
-  bottom: 7.5%;
-  left: 5%;
+  bottom: -13%;
   z-index: 2;
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 8%;
   text-align: center;
-  font-size: 0.85rem;
+  font-size: 1rem;
   line-height: 1.2;
 }
 
-.missionVision h3 {
-  margin-bottom: 0.5rem;
-  font-size: 0.9rem;
+.missionVision h2 {
+  margin-top: 2.5rem;
+  font-size: 1.2rem;
 }

@@ -6,6 +6,8 @@
     <title>Vutomi Creatives - Contact</title>
     <link rel="shortcut icon" href="media/logo.ico" type="image/x-icon" />
     <link rel="stylesheet" href="main.css" />
+    <link rel="stylesheet" href="contact.css" />
+    <link rel="stylesheet" href="https://use.typekit.net/xoy4aqi.css" />
   </head>
   <body>
     <main class="contactPage">
@@ -42,6 +44,60 @@
         </div>
       </div>
       <div id="heading"><h2>Contact</h2></div>
+      <form
+        class="contactForm"
+        action="mailto:info@vutomi.co.za"
+        method="post"
+        enctype="text/plain"
+      >
+        <div class="contactFormPanel">
+          <label class="contactField">
+            <span class="visuallyHidden">Name</span>
+            <input
+              type="text"
+              name="name"
+              placeholder="NAME"
+              autocomplete="name"
+              required
+            />
+          </label>
+          <label class="contactField">
+            <span class="visuallyHidden">Email</span>
+            <input
+              type="email"
+              name="email"
+              placeholder="EMAIL"
+              autocomplete="email"
+              required
+            />
+          </label>
+          <label class="contactField contactMessage">
+            <span class="visuallyHidden">Leave a message</span>
+            <textarea
+              name="message"
+              placeholder="LEAVE A MESSAGE"
+              required
+            ></textarea>
+          </label>
+        </div>
+        <button class="contactSubmit" type="submit">SEND</button>
+      </form>
+      <footer class="contactFooter">
+        <div class="contactDetails">
+          <a href="mailto:info@vutomi.co.za">info@vutomi.co.za</a>
+          <a href="tel:+27111234567">+27 11 123 4567</a>
+          <p class="contactAddress">Midrand, Johannesburg South Africa</p>
+          <div class="contactSocials" aria-hidden="true">
+            <span>f</span>
+            <span>X</span>
+            <span>◎</span>
+            <span>in</span>
+          </div>
+        </div>
+        <p class="contactCopyright">
+          @2026 VUTOMI CREATIVES - ALL RIGHTS RESERVED
+        </p>
+      </footer>
     </main>
   </body>
 </html>

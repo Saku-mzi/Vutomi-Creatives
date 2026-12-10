@@ -1,0 +1,41 @@
+* {
+  margin: 0;
+  padding: 0;
+  color: rgb(255, 255, 255);
+  font-family: inherit;
+  border: 0;
+}
+
+.strategyPage #heading {
+  top: 15%;
+  left: 50%;
+  width: min(90%, 24rem);
+  transform: translateX(-50%);
+  text-align: center;
+}
+
+.strategyGoals {
+  position: absolute;
+  top: 33%;
+  right: 1rem;
+  bottom: 7%;
+  left: 1rem;
+  z-index: 2;
+  width: 50%;
+  margin: 0 auto;
+  overflow-y: auto;
+  text-align: center;
+  font-size: clamp(1rem, 1.35vw, 1.5rem);
+  line-height: 1.2;
+}
+
+.strategyGoals p + p {
+  margin-top: 1.5rem;
+}
+
+@media (max-width: 600px) {
+  .strategyGoals {
+    top: 29%;
+    bottom: 5%;
+  }
+}
